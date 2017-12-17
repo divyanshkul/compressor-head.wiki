@@ -1,4 +1,4 @@
-So, as you all might be knowing, Open Source is based on the principle of coming up and helping each other grow and reach the point in life where we could have never imagined. Therefore, we invite you to come work with us on this project and help us grow. 
+As you all know, Open Source is based on the principle of coming up and helping each other grow and reach the point in life where we could have never imagined. Therefore, we invite you to come work with us on this project and help us grow. 
 
 Nothing is perfect, therefore you should try and help us take this project to "nearly perfect".
 So, if you'd like to get more hands-on with the project, check out the following documentation:
