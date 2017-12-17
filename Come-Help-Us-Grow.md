@@ -7,4 +7,4 @@ So, if you'd like to get more hands-on with the project, check out the following
 
 Come be a part of our beautiful [Jboss Community](https://developer.jboss.org/welcome) and help us grow!
 
-![Jboss Community Logo](https://upload.wikimedia.org/wikipedia/commons/9/95/JBoss_logo.svg)
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/JBoss_logo.svg" height="150">
